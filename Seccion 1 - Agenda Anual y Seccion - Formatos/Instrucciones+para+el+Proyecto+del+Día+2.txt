@@ -1,0 +1,13 @@
+Instrucciones para el Proyecto del Día 2
+----------------------------------------
+
+Seguro estás tan entusiasmado como yo de poner manos a la obra en un nuevo proyecto por tu cuenta. Para el proyecto de hoy, te brindaré una planilla sin ningún tipo de formato, y tu objetivo será darle tu estilo personal, pero a su vez priorizar que la información quede más clara y entendible.
+
+Tomémonos un momento para recordar las herramientas que puedes utilizar: 
+- Fuentes, tamaños de fuentes, colores
+- Rellenos de celda, bordes y alineación
+- Combinar y ajustar el tamaño de celdas
+
+Necesitarás todas estas herramientas, para presentar la información que estarás recibiendo, de forma tal que se vea profesional e interesante para un gerente que deberá recibir estos datos.
+
+También es parte de la consigna que copies el formato que te brindaré la celda A1 y lo apliques al título de la tabla, porque tiene los colores de la empresa ficticia a la que corresponden estos resultados.

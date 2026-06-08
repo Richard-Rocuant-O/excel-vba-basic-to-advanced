@@ -1,0 +1,14 @@
+Instrucciones para el Proyecto del Día 11
+-----------------------------------------
+
+Tal vez hayas oído la frase el que busca encuentra, y a mí me gustaría agregar, que el que mejor sabe buscar es el que más rápido encuentra.
+
+Para el proyecto del día de hoy tendrás como desafío realizar cuatro búsquedas que requieren aplicar distintos tipos de estrategias, así que ten presentes todas las que vimos a lo largo del día de hoy (búsquedas verticales, búsquedas con datos parciales, búsquedas hacia la izquierda, e incluso búsquedas aplicando las fórmulas que hemos visto y que nos ayudan a mantener la integridad de los datos).
+
+Deberás tener en cuenta las particularidades de la búsqueda a realizar, para reconocer las herramientas correctas a implementar en cada caso.
+
+Encontrarás todas las instrucciones que necesitas para resolverlo en el archivo adjunto con el proyecto, junto con un indicador que te orientará acerca de qué tan cerca estás de cumplir el objetivo 
+
+Como siempre, tienes el cuestionario-guía paso a paso que deberías tener abierto a lo largo de toda la realización del proyecto para que no se te pase nada, y también contarás con mi solución publicada en la siguiente lección para que puedas resolver cualquier duda con el proyecto, pero recuerda que lo más importante aquí es el esfuerzo que puedas dedicarle, aún si no llegas a todos los resultados correctos, ya que ahí es donde ocurre realmente el aprendizaje.
+
+Espero que te diviertas mucho con el proyecto, y que te sea de utilidad para validar todos los conocimientos que has adquirido el día de hoy gracias a Excel Total. Así que manos a la obra, y mucha suerte.

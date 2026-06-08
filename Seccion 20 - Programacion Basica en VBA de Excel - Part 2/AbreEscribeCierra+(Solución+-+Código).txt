@@ -1,0 +1,36 @@
+Sub PruebasBasicas()
+
+
+'Abre el libro Libro1.xlsx
+
+Workbooks.Open Filename:="C:\Users\usuario\Desktop\Libro1.xlsx"
+
+
+'Activa el Libro1.xlsx
+
+Workbooks("Libro1.xlsx").Activate
+
+
+'En dos líneas selecciona el rango A1 de Hoja1 y escribe texto
+
+Worksheets("Hoja1").Range("A1").Select
+
+Selection.Value = "Esta es la celda A1"
+
+
+'En una sola linea selecciona el rango A1 de Hoja2 y escribe texto
+
+Worksheets("Hoja2").Range("A1").Value = "Esta también es la celda A1"
+
+
+'En una sola línea selecciona el rango A1:B5 de Hoja3 y escribe "Curso" en cada celda
+
+Worksheets("Hoja3").Range("A1:B5").Value = "Curso"
+
+
+'Cierra Libro1.xlsx guardando los cambios
+
+Workbooks("Libro1.xlsx").Close SaveChanges:=True
+
+
+End Sub

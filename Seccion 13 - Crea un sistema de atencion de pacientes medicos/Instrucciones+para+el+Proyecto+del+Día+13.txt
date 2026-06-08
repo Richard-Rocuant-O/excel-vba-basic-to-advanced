@@ -1,0 +1,22 @@
+Instrucciones para el proyecto del Día 13
+-----------------------------------------
+
+Cómo sabes, me gusta terminar todos los días dándote la posibilidad de que desarrolles una aplicación real con los contenidos que hayamos aprendido en cada jornada, y por qué no, seguir construyendo sobre los contenidos previos para hacerlo aún más completo.
+
+El día de hoy tienes a cargo la implementación de una planilla de búsqueda de datos de asociados a un servicio de prestadores médicos. Esta planilla ya tiene implementado su diseño y los campos que se requiere que devuelva, para que tú puedas concentrarte en el apartado de búsqueda.
+
+Esta planilla debe ser capaz de traer todos los datos de los pacientes, con tan solo solicitarles el número de asociado, para poder elaborar las facturas por los diferentes servicios prestados. Por suerte, eres estudiante de Excel Total, y sabes diseñar planillas de búsqueda profesionales.
+
+Estas son las indicaciones puntuales:
+	- Separa los nombres y apellidos de los asociados en distintas columnas para realizar búsquedas que devuelvan resultados específicos
+	- Utiliza validación de datos para que el usuario solo pueda ingresar o escoger números de pacientes que existan en la base de datos
+	- Utiliza funciones de búsqueda para devolver los datos solicitados, correspondientes a cada número de asociado
+	- Vincula las tablas de planes de salud y de especialidades, identificando un campo común entre ambas para poder traer nuevos datos.
+	
+Una vez que hayas resuelto la parte principal de tu planilla de datos, te dejo un pequeño desafío adicional: este servicio médico ofrece diferentes niveles de descuento, de acuerdo con el tipo de plan que contrata cada asociado. Tu planilla tendrá que ser capaz de calcular el valor final de un medicamento, con el nivel de descuento específico que le corresponda al asociado, de acuerdo con el tipo de plan que tiene contratado. Es decir, tu planilla de búsqueda debe ser capaz de identificar qué porcentaje de descuento le corresponde a cada asociado, y aplicarlo sobre un precio sin descuento, para devolver el precio que debe pagar la persona de acuerdo con su plan.
+
+Parece complicado, y aunque no es imposible, está a la altura de lo que has aprendido hasta ahora.
+
+Como siempre, hz tu mejor intento por tu cuenta. Mantén abierto el cuestionario que sigue a continuación para que puedas guiarte paso a paso, y así no enredarte en todo lo que requiere esta consigna, y si llegas a un punto de no encontrarle al vuelta, te espero en el siguiente video con mi solución a este proyecto.
+
+Buena suerte, y que te diviertas mucho!

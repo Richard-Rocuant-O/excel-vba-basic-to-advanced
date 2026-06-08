@@ -1,0 +1,19 @@
+Instrucciones para el Proyecto del Día 14
+-----------------------------------------
+
+Una vez más nos preparamos para cerrar otro estupendo día con un proyecto final donde podrás aplicar todos tus nuevos conocimientos adquiridos, con un proyecto de la vida real.
+
+CONSIGNA:
+Tienes que elaborar un gráfico de líneas que muestre cómo ha cambiado la cotización entre el dólar y el euro en los últimos 30 días, a partir de una tabla con cotizaciones que puedes descargar del recurso adjunto a esta lección.
+
+Sin embargo, tiene una trampa: vamos a partir de una tabla con muchos datos históricos, a los que se pueden agregar nuevos valores a medida que pasa el tiempo, dado que las cotizaciones cambian permanentemente. Tu gráfico debe mostrar siempre los últimos 30 valores de la tabla, que se encontrarán en la parte inferior.
+
+Para ello, deberemos:
+- Crear rangos dinámicos
+- Configurar sus parámetros correctamente para que se desplacen hasta el final de la tabla, y tengan un tamaño de 30 filas
+
+Por lo demás, puedes darle el estilo que prefieras a tu gráfico: esa parte la dejo a tu criterio para que tu gráfico resulte lo más atractivo posible.
+
+Tienes a tu disposición herramientas muy poderosas, y lo que es más importante, los conocimientos para aprovecharlas y lograr lo que imagines. De modo que pon manos a la obra, diviértete en el proceso, apóyate en el cuestionario paso a paso que sigue a continuación, al que te recomiendo tener siempre abierto durante la ejecución de tu proyecto, y si en algún punto tienes alguna dificultad, te estaré esperando en la siguiente lección para mostrarte el proceso que he seguido para solucionarlo.
+
+Mucha suerte.

@@ -1,0 +1,22 @@
+Consigna para el Proyecto del Día 4
+-----------------------------------
+
+Hemos llegado al final de las lecciones del día de hoy, por lo que solo nos queda poner en práctica lo aprendido, para sorprendernos una vez más con las cosas que podemos hacer gracias a nuestros nuevos conocimientos. 
+
+Recibirás una planilla con las calificaciones de varios alumnos, y tu objetivo será calcular la calificación promedio que ha obtenido cada uno de ellos en el curso, pero expresándola de manera que sea clara y legible, en números enteros.
+
+Para ello tendrás que hacer tres cosas:
+	• Calcular el promedio de todas las calificaciones obtenidas por cada estudiante
+	• Redondear los valores al entero más cercano
+	• Y ocultar de la vista los números decimales utilizando el formato de números
+	
+Para lograrlo en una sola celda, tienes que:
+	• Combinar funciones para que el redondeo y el promedio se hagan conjuntamente
+	• En otra parte de la planilla, calcula el promedio de calificaciones finales de todos los alumnos que no hayan aprobado. Dado que aquí se aprueba con 6, puedes utilizar una fórmula matricial para calcular el promedio de los promedios que sean menores a 6 (recuerda que habíamos redondeado a enteros)
+	• Finalmente...
+		a) Si tienes una versión reciente de Excel (365, 2021 o posterior), tienes que ordenar alfabéticamente los nombres de los alumnos para confeccionar un listado ordenado.
+		b) Si tu versión de Excel es anterior, puedes mirar la solución que publicaremos en la próxima clase para ver el proceso en marcha, y luego en los siguientes días aprenderás otras maneras de lograr lo mismo.
+
+Tienes todas las herramientas para lograrlo, pero también sé que estarás resolviendo cálculos avanzados, de modo que lo importante aquí es que puedas hacer tu mejor intento. Como siempre te sugiero mantener abierto el cuestionario que sigue a continuación para poder guiarte con la ayuda paso a paso que te ofrezco allí. No lo desaproveches.
+
+Yo te estaré esperando en la siguiente lección para mostrarte cómo lo he resuelto yo, esto puede servirte para comparar tus resultados, o para destrabar cualquier dificultad que hayas tenido. Lo importante es que lo intentes y te diviertas en el proceso.

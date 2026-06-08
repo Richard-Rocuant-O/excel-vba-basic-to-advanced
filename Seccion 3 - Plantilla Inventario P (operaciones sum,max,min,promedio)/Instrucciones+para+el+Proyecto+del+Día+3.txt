@@ -1,0 +1,31 @@
+Instrucciones para el Proyecto del Día 3
+----------------------------------------
+
+Un día más casi termina, pero antes vamos a poner en práctica todo lo que hemos aprendido en un nuevo proyecto de Excel.
+
+Te propongo un juego de roles. Por hoy, trabajas en una empresa que vende productos de construcción. Has recibido una planilla con los resultados de ventas de la semana, y tu jefe te ha pedido que analices qué resultados han tenido, para encontrar oportunidades de mejorar sus políticas de ventas.
+
+El libro que recibes contiene una tabla con mucha información:
+	• Los listados de productos que nuestro comercio vende
+	• Los precios de venta al público de cada uno de estos productos
+	• Su costo de reposición (cuánto le costó a la empresa comprar el producto para tenerlo en su stock)
+	• Los detalles de cómo se vende cada producto
+	• Las unidades vendidas para cada producto y día de la semana
+
+CONSIGNA:
+1- Calcular los siguientes campos:
+	• El total de ventas (la suma de unidades vendidas por cada producto en toda la semana)
+	• El total de ingresos (el dinero que ha recibido el negocio por vender estos productos, y es la multiplicación de todas las unidades vendidas, por su precio de venta al público)
+	• El total de costos (cuánto le ha costado al negocio comprar los productos que ha vendido, y es la multiplicación entre el costo de reposición y el total de ventas)
+	• Los beneficios (la diferencia obtenida por la empresa al realizar una venta, luego de pagar los costos)
+	• Las ventas promedio, que es precisamente el promedio de unidades que cada producto vendió por día durante la semana)
+	• Finalmente, calcula el total de cada uno de esos campos (menos el de Ventas Promedio, ya que no tiene sentido sumar promedios)
+
+2- Con esta información, tendrás que analizar:
+	• Cuál es el producto que más BENEFICIOS genera, y el que menos
+	•  Cuál fue el día en que más VENTAS se han realizado, y el que menos
+
+Hay mucho por hacer, pero con lo que has aprendido hoy, sabes que puedes lograrlo con la ayuda de nuestro buen amigo Excel, y así sorprender a tu jefe con tu eficiencia.
+Como siempre, antes de comenzar, te recomiendo abrir el cuestionario que viene a continuación, y mantenerlo abierto a lo largo de todo el proyecto para poder ir chequeando que no te falte nada, y de paso usarlo como guía de trabajo.
+
+Así que activa el modo "máxima concentración" y pon manos a la obra. Quiero que hagas tu mejor intento, pero si tienes alguna dificultad, no te preocupes, te estaré esperando en la siguiente lección para mostrarte cómo lo he resuelto yo.

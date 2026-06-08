@@ -1,0 +1,29 @@
+Instrucciones para el Proyecto del Día 12
+-----------------------------------------
+
+Llega el final de otro día, y con ello, la oportunidad de practicar todos nuestros conocimientos adquiridos, con un nuevo proyecto de la realidad laboral cotidiana. 
+
+Vas a descargar un archivo que contiene un registro de distintas transacciones en el rubro de la venta de herramientas y artículos de construcción, realizados por distintos vendedores. Tendrás que presentar los resultados logrados en el periodo que abarca esta extracción de datos.
+
+PASOS
+-----
+1. Convierte los datos de la Hoja1 en una tabla con un estilo personalizado por ti, diferente de los que se encuentran de manera predeterminada. 
+2. Coloca un nombre relevante a esta tabla, elegido por tí.
+3. Completa las columnas que se encuentran en blanco entre las columnas G y H (recuerda utilizar referencias estructuradas para facilitar los cálculos):
+	• La columna total se calcula como el monto total de la transacción, es decir, la multiplicación de la cantidad de artículos por su precio unitario
+	• La comisión del 7% se calcula sobre ese total, es decir lo obtendremos al multiplicar el Total por 0.07
+	• La ganancia final es la diferencia entre el total, menos la comisión
+3. Agrega una fila de totales al final de la tabla, que realice los siguientes cálculos:
+	• El recuento de la columna fecha
+	• El promedio de la cantidad
+	• Y la suma de cada columna que contenga valores en moneda
+4. Asegúrate de que en la primera columna de la tabla sólo se puedan ingresar fechas comprendidas entre el 01/07/2023 y el 31/07/2023
+5. Crea un segmentador para elegir entre los diferentes vendedores, de modo tal que sea más sencillo filtrarlos.
+6. Por fuera de la tabla, utilizando únicamente referencias estructuradas, y aplicando las fórmulas apropiadas, obtén la siguiente información:
+	• La suma de cantidad
+	• El promedio de comisión por venta
+	• El valor más alto de ganancia final (es decir, el valor máximo)
+	
+Espero que este proyecto te guste tanto como a mí, y que puedas sorprenderte por la gran fluidez que aportan las tablas para trabajar con datos estructurados en Excel. Sin embargo, como te digo siempre: estarás practicando contenidos que seguramente sean nuevos para ti, de modo que tómate el tiempo necesario para resolverlo, y continúa aprendiendo en el proceso. 
+Antes de comenzar no olvides abrir el cuestionario que viene a continuación con toda la guia paso a paso para que nada se te pase por alto.
+Yo te estaré esperando en la clase siguiente para mostrarte cómo lo he resuelto yo, pero verdaderamente quiero que aproveches esta oportunidad para hacer tu mejor intento. Muchos éxitos, y una vez más felicidades por haber llegado hasta aquí.
